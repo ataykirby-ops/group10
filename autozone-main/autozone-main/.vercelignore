@@ -1,0 +1,16 @@
+# Keep deployment upload lean and deterministic; Vercel will install/build remotely.
+vendor/
+node_modules/
+mobile/
+output/
+public/build/
+
+# Local-only and secret files
+.env
+.env.local
+*.log
+
+# Tooling and metadata
+.vercel/
+.idea/
+.vscode/

@@ -1,0 +1,67 @@
+- main [ref=e2]:
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e5]: CASS
+      - generic [ref=e6]:
+        - generic [ref=e7]: Cavite Auto Supplies & Services
+        - generic [ref=e8]: Quick customer onboarding for service bookings and orders
+    - generic [ref=e9]:
+      - generic [ref=e10]:
+        - generic [ref=e11]: 
+        - text: Quick registration
+      - heading "Create your customer account in one calm, fast step." [level=1] [ref=e12]
+      - paragraph [ref=e13]: Set up your profile once, then come back to book services, check orders, and manage your visit history without retyping the basics.
+    - list [ref=e14]:
+      - listitem [ref=e15]:
+        - generic [ref=e16]: 
+        - text: Designed for fast customer onboarding on desktop and mobile.
+      - listitem [ref=e17]:
+        - generic [ref=e18]: 
+        - text: Keeps service details ready for the next appointment.
+      - listitem [ref=e19]:
+        - generic [ref=e20]: 
+        - text: Matches the same visual language as the refreshed login flow.
+    - generic [ref=e21]:
+      - generic [ref=e22]:
+        - generic [ref=e23]: Book faster
+        - text: Return without rebuilding your profile each time.
+      - generic [ref=e24]:
+        - generic [ref=e25]: Track activity
+        - text: See orders and bookings from one account.
+      - generic [ref=e26]:
+        - generic [ref=e27]: Stay ready
+        - text: Add extra vehicle details after sign in if needed.
+  - generic [ref=e28]:
+    - generic [ref=e29]:
+      - generic [ref=e30]: Customer registration
+      - heading "Create your account" [level=2] [ref=e31]
+      - paragraph [ref=e32]: Enter the essentials below and you will be ready to sign in right away.
+    - generic [ref=e33]:
+      - generic [ref=e34]:
+        - generic [ref=e35]: Full name
+        - textbox "Full name" [ref=e36]:
+          - /placeholder: Your full name
+      - generic [ref=e37]:
+        - generic [ref=e38]: Email address
+        - textbox "Email address" [ref=e39]:
+          - /placeholder: you@example.com
+      - generic [ref=e40]:
+        - generic [ref=e41]: Password
+        - textbox "Password" [ref=e42]:
+          - /placeholder: Use at least 8 characters
+        - button "Toggle password visibility" [ref=e43] [cursor=pointer]:
+          - generic [ref=e44]: 
+      - generic [ref=e45]:
+        - generic [ref=e46]: Confirm password
+        - textbox "Confirm password" [ref=e47]:
+          - /placeholder: Re-enter your password
+        - button "Toggle confirm password visibility" [ref=e48] [cursor=pointer]:
+          - generic [ref=e49]: 
+      - button "Create account" [ref=e50] [cursor=pointer]
+    - generic [ref=e51]:
+      - strong [ref=e52]: "Good to know:"
+      - text: You can add your address, phone number, and vehicle details to your profile after sign in.
+    - generic [ref=e53]:
+      - generic [ref=e54]: Already have an account?
+      - link "Login here" [ref=e55] [cursor=pointer]:
+        - /url: index.php?type=customer

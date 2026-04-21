@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-labelledby="title desc">
+  <title id="title">Shop placeholder</title>
+  <desc id="desc">A neutral storefront illustration used when a shop photo is unavailable.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#dbeafe"/>
+      <stop offset="100%" stop-color="#bfdbfe"/>
+    </linearGradient>
+    <linearGradient id="awning" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#1d4ed8"/>
+      <stop offset="100%" stop-color="#1e40af"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="480" height="320" fill="url(#bg)"/>
+  <rect x="84" y="92" width="312" height="176" rx="14" fill="#ffffff" stroke="#93c5fd" stroke-width="4"/>
+  <path d="M96 92h288l-22 46H118z" fill="url(#awning)"/>
+  <path d="M96 92h48l-18 46H96z" fill="#2563eb"/>
+  <path d="M192 92h48l-9 46h-48z" fill="#2563eb"/>
+  <path d="M288 92h48l9 46h-48z" fill="#2563eb"/>
+  <rect x="124" y="156" width="74" height="82" rx="10" fill="#dbeafe"/>
+  <rect x="214" y="132" width="142" height="106" rx="10" fill="#eff6ff" stroke="#bfdbfe" stroke-width="3"/>
+  <rect x="238" y="156" width="44" height="44" rx="8" fill="#93c5fd"/>
+  <rect x="292" y="156" width="44" height="44" rx="8" fill="#93c5fd"/>
+  <circle cx="161" cy="198" r="18" fill="#1d4ed8" opacity="0.15"/>
+  <path d="M156 188h10v20h-10zM146 198h30" stroke="#1d4ed8" stroke-width="8" stroke-linecap="round"/>
+  <path d="M252 92V68c0-6 5-11 11-11h16c6 0 11 5 11 11v24" fill="none" stroke="#60a5fa" stroke-width="8" stroke-linecap="round"/>
+  <text x="240" y="282" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#1e3a8a">
+    Shop photo unavailable
+  </text>
+</svg>

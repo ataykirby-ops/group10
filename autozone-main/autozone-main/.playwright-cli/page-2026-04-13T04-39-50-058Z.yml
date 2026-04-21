@@ -1,0 +1,277 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - heading " Cavite Auto" [level=2] [ref=e4]:
+        - generic [ref=e5]: 
+        - text: Cavite Auto
+      - paragraph [ref=e6]: Supplies & Services
+    - list [ref=e7]:
+      - listitem [ref=e8]:
+        - link " Dashboard" [ref=e9] [cursor=pointer]:
+          - /url: /jc/dashboard.php
+          - generic [ref=e11]: 
+          - text: Dashboard
+      - listitem [ref=e12]:
+        - link " Inventory" [ref=e13] [cursor=pointer]:
+          - /url: /jc/modules/supplies/supplies.php
+          - generic [ref=e15]: 
+          - text: Inventory
+      - listitem [ref=e16]:
+        - link " Services" [ref=e17] [cursor=pointer]:
+          - /url: /jc/modules/services/services.php
+          - generic [ref=e19]: 
+          - text: Services
+      - listitem [ref=e20]:
+        - link " Shop Map" [ref=e21] [cursor=pointer]:
+          - /url: /jc/modules/shops/shops_map.php
+          - generic [ref=e23]: 
+          - text: Shop Map
+      - listitem [ref=e24]:
+        - link " Suppliers" [ref=e25] [cursor=pointer]:
+          - /url: /jc/modules/suppliers/suppliers.php
+          - generic [ref=e27]: 
+          - text: Suppliers
+      - listitem [ref=e28]:
+        - link " CRM" [ref=e29] [cursor=pointer]:
+          - /url: /jc/admin/crm
+          - generic [ref=e31]: 
+          - text: CRM
+      - listitem [ref=e32]:
+        - link " HR" [ref=e33] [cursor=pointer]:
+          - /url: /jc/admin/hr
+          - generic [ref=e35]: 
+          - text: HR
+      - listitem [ref=e36]:
+        - link " Procurement" [ref=e37] [cursor=pointer]:
+          - /url: /jc/admin/procurement
+          - generic [ref=e39]: 
+          - text: Procurement
+      - listitem [ref=e40]:
+        - link " Accounting" [ref=e41] [cursor=pointer]:
+          - /url: /jc/admin/accounting
+          - generic [ref=e43]: 
+          - text: Accounting
+      - listitem [ref=e44]:
+        - link " Customers" [ref=e45] [cursor=pointer]:
+          - /url: /jc/modules/customers/customers.php
+          - generic [ref=e47]: 
+          - text: Customers
+      - listitem [ref=e48]:
+        - link " Orders" [ref=e49] [cursor=pointer]:
+          - /url: /jc/modules/orders/orders.php
+          - generic [ref=e51]: 
+          - text: Orders
+      - listitem [ref=e52]:
+        - link " Bookings" [ref=e53] [cursor=pointer]:
+          - /url: /jc/admin/bookings
+          - generic [ref=e55]: 
+          - text: Bookings
+      - listitem [ref=e56]:
+        - link " Service History" [ref=e57] [cursor=pointer]:
+          - /url: /jc/modules/service_history/service_history.php
+          - generic [ref=e59]: 
+          - text: Service History
+      - listitem [ref=e60]:
+        - link " Reports" [ref=e61] [cursor=pointer]:
+          - /url: /jc/modules/reports/reports.php
+          - generic [ref=e63]: 
+          - text: Reports
+      - listitem [ref=e64]:
+        - link " Direct Ordering" [ref=e65] [cursor=pointer]:
+          - /url: /jc/modules/dss/dss.php
+          - generic [ref=e67]: 
+          - text: Direct Ordering
+      - listitem [ref=e68]:
+        - link " Access Control" [ref=e69] [cursor=pointer]:
+          - /url: /jc/settings/roles
+          - generic [ref=e71]: 
+          - text: Access Control
+      - listitem [ref=e72]:
+        - link " Logout" [ref=e73] [cursor=pointer]:
+          - /url: /jc/modules/logout.php
+          - generic [ref=e75]: 
+          - text: Logout
+  - generic [ref=e76]:
+    - generic [ref=e77]:
+      - generic [ref=e79]:
+        - generic [ref=e80]: 
+        - textbox "Search system..." [ref=e81]
+      - generic [ref=e82]:
+        - button " 2" [ref=e83] [cursor=pointer]:
+          - generic [ref=e84]: 
+          - generic [ref=e85]: "2"
+        - generic [ref=e88]: 
+        - button " Logout" [ref=e89] [cursor=pointer]:
+          - generic [ref=e90]: 
+          - text: Logout
+    - generic [ref=e91]:
+      - generic [ref=e92]:
+        - heading "Access Control" [level=1] [ref=e93]
+        - paragraph [ref=e94]: Manage staff accounts, roles, and permissions for your organization.
+      - generic [ref=e95]:
+        - generic [ref=e96]:
+          - generic [ref=e97]: "5"
+          - generic [ref=e98]: Staff
+        - generic [ref=e99]:
+          - generic [ref=e100]: "5"
+          - generic [ref=e101]: Roles
+        - generic [ref=e102]:
+          - generic [ref=e103]: "8"
+          - generic [ref=e104]: Job Titles
+        - generic [ref=e105]:
+          - generic [ref=e106]: "15"
+          - generic [ref=e107]: Modules
+      - tablist [ref=e108]:
+        - tab " Staff" [selected] [ref=e109] [cursor=pointer]:
+          - generic [ref=e110]: 
+          - text: Staff
+        - tab " Roles" [ref=e111] [cursor=pointer]:
+          - generic [ref=e112]: 
+          - text: Roles
+        - tab " Permissions" [ref=e113] [cursor=pointer]:
+          - generic [ref=e114]: 
+          - text: Permissions
+        - tab " Job Titles" [ref=e115] [cursor=pointer]:
+          - generic [ref=e116]: 
+          - text: Job Titles
+        - tab " Activity" [ref=e117] [cursor=pointer]:
+          - generic [ref=e118]: 
+          - text: Activity
+      - generic [ref=e119]:
+        - generic [ref=e120]:
+          - heading "Staff Directory" [level=2] [ref=e121]
+          - button "+ Add Staff" [ref=e122] [cursor=pointer]:
+            - generic [ref=e123]: +
+            - text: Add Staff
+        - generic [ref=e124]:
+          - generic [ref=e125]:
+            - generic [ref=e126]:
+              - generic [ref=e127]: JT
+              - generic [ref=e128]:
+                - generic [ref=e129]: John Tampilic
+                - generic [ref=e130]: text@gmail.com
+            - generic [ref=e131]:
+              - generic [ref=e132]:
+                - generic [ref=e133]: 
+                - text: Staff
+              - generic [ref=e134]: Active
+            - generic [ref=e135]:
+              - generic [ref=e136]: Manual role
+              - generic [ref=e137]:
+                - text: test
+                - generic "Remove role" [ref=e138] [cursor=pointer]: ×
+            - generic [ref=e139]:
+              - button "+ Assign Role" [ref=e140] [cursor=pointer]:
+                - generic [ref=e141]: +
+                - text: Assign Role
+              - button " Access Rules" [ref=e142] [cursor=pointer]:
+                - generic [ref=e143]: 
+                - text: Access Rules
+              - button "" [ref=e144] [cursor=pointer]:
+                - generic [ref=e145]: 
+          - generic [ref=e146]:
+            - generic [ref=e147]:
+              - generic [ref=e148]: J
+              - generic [ref=e149]:
+                - generic [ref=e150]: John
+                - generic [ref=e151]: admin@gmail.com
+            - generic [ref=e152]:
+              - generic [ref=e153]:
+                - generic [ref=e154]: 
+                - text: Staff
+              - generic [ref=e155]:
+                - generic [ref=e156]: 
+                - text: Front Desk Staff
+              - generic [ref=e157]: Active
+            - generic [ref=e159]: No role assigned
+            - generic [ref=e160]:
+              - button "+ Assign Role" [ref=e161] [cursor=pointer]:
+                - generic [ref=e162]: +
+                - text: Assign Role
+              - button " Access Rules" [ref=e163] [cursor=pointer]:
+                - generic [ref=e164]: 
+                - text: Access Rules
+              - button "" [ref=e165] [cursor=pointer]:
+                - generic [ref=e166]: 
+          - generic [ref=e167]:
+            - generic [ref=e168]:
+              - generic [ref=e169]: FD
+              - generic [ref=e170]:
+                - generic [ref=e171]: Front Desk Staff
+                - generic [ref=e172]: staff@ncst.edu.ph
+            - generic [ref=e173]:
+              - generic [ref=e174]:
+                - generic [ref=e175]: 
+                - text: Staff
+              - generic [ref=e176]:
+                - generic [ref=e177]: 
+                - text: Front Desk Staff
+              - generic [ref=e178]: Active
+            - generic [ref=e180]: No role assigned
+            - generic [ref=e181]:
+              - button "+ Assign Role" [ref=e182] [cursor=pointer]:
+                - generic [ref=e183]: +
+                - text: Assign Role
+              - button " Access Rules" [ref=e184] [cursor=pointer]:
+                - generic [ref=e185]: 
+                - text: Access Rules
+              - button "" [ref=e186] [cursor=pointer]:
+                - generic [ref=e187]: 
+          - generic [ref=e188]:
+            - generic [ref=e189]:
+              - generic [ref=e190]: OM
+              - generic [ref=e191]:
+                - generic [ref=e192]: Operations Manager
+                - generic [ref=e193]: manager@ncst.edu.ph
+            - generic [ref=e194]:
+              - generic [ref=e195]:
+                - generic [ref=e196]: 
+                - text: Manager
+              - generic [ref=e197]:
+                - generic [ref=e198]: 
+                - text: Operations Manager
+              - generic [ref=e199]: Active
+            - generic [ref=e200]:
+              - generic [ref=e201]: Manual role
+              - generic [ref=e202]:
+                - text: Manager
+                - generic "Remove role" [ref=e203] [cursor=pointer]: ×
+            - generic [ref=e204]:
+              - button "+ Assign Role" [ref=e205] [cursor=pointer]:
+                - generic [ref=e206]: +
+                - text: Assign Role
+              - button " Access Rules" [ref=e207] [cursor=pointer]:
+                - generic [ref=e208]: 
+                - text: Access Rules
+              - button "" [ref=e209] [cursor=pointer]:
+                - generic [ref=e210]: 
+          - generic [ref=e211]:
+            - generic [ref=e212]:
+              - generic [ref=e213]: JT
+              - generic [ref=e214]:
+                - generic [ref=e215]: John Tampilic
+                - generic [ref=e216]: test@gmail.com
+            - generic [ref=e217]:
+              - generic [ref=e218]:
+                - generic [ref=e219]: 
+                - text: Staff
+              - generic [ref=e220]:
+                - generic [ref=e221]: 
+                - text: Mechanic
+              - generic [ref=e222]: Active
+            - generic [ref=e223]:
+              - generic [ref=e224]: Manual role
+              - generic [ref=e225]:
+                - text: test
+                - generic "Remove role" [ref=e226] [cursor=pointer]: ×
+            - generic [ref=e227]:
+              - button "+ Assign Role" [ref=e228] [cursor=pointer]:
+                - generic [ref=e229]: +
+                - text: Assign Role
+              - button " Access Rules" [ref=e230] [cursor=pointer]:
+                - generic [ref=e231]: 
+                - text: Access Rules
+              - button "" [ref=e232] [cursor=pointer]:
+                - generic [ref=e233]: 
+      - text: +                       +           
+  - text: + +    +

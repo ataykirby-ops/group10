@@ -1,0 +1,266 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - heading " Cavite Auto" [level=2] [ref=e4]:
+        - generic [ref=e5]: 
+        - text: Cavite Auto
+      - paragraph [ref=e6]: Supplies & Services
+    - list [ref=e7]:
+      - listitem [ref=e8]:
+        - link " Dashboard" [ref=e9] [cursor=pointer]:
+          - /url: /jc/customer_dashboard.php
+          - generic [ref=e11]: 
+          - text: Dashboard
+      - listitem [ref=e12]:
+        - link " Find Shops" [ref=e13] [cursor=pointer]:
+          - /url: /jc/customer_shops_search.php
+          - generic [ref=e15]: 
+          - text: Find Shops
+      - listitem [ref=e16]:
+        - link " Shop Products" [ref=e17] [cursor=pointer]:
+          - /url: /jc/customer_shop_products.php
+          - generic [ref=e19]: 
+          - text: Shop Products
+      - listitem [ref=e20]:
+        - link " Book Service" [ref=e21] [cursor=pointer]:
+          - /url: /jc/customer_book_service.php
+          - generic [ref=e23]: 
+          - text: Book Service
+      - listitem [ref=e24]:
+        - link " My Bookings" [ref=e25] [cursor=pointer]:
+          - /url: /jc/customer_bookings.php
+          - generic [ref=e27]: 
+          - text: My Bookings
+      - listitem [ref=e28]:
+        - link " Cart" [ref=e29] [cursor=pointer]:
+          - /url: /jc/customer_checkout.php
+          - generic [ref=e31]: 
+          - text: Cart
+      - listitem [ref=e32]:
+        - link " Logout" [ref=e33] [cursor=pointer]:
+          - /url: /jc/modules/customer_logout.php
+          - generic [ref=e35]: 
+          - text: Logout
+  - generic [ref=e36]:
+    - generic [ref=e37]:
+      - generic [ref=e39]:
+        - generic [ref=e40]: 
+        - textbox "Search system..." [ref=e41]
+      - generic [ref=e42]:
+        - generic [ref=e43]:
+          - generic [ref=e45]: 
+          - generic [ref=e46]:
+            - generic [ref=e47]: Codex Customer
+            - generic [ref=e48]: Customer
+        - button " Logout" [ref=e49] [cursor=pointer]:
+          - generic [ref=e50]: 
+          - text: Logout
+    - generic [ref=e52]:
+      - generic [ref=e53]:
+        - heading " Find Auto Shops" [level=1] [ref=e54]:
+          - generic [ref=e55]: 
+          - text: Find Auto Shops
+        - paragraph [ref=e56]: Search and filter from trusted auto repair shops in Cavite
+      - generic [ref=e58]:
+        - generic [ref=e59]:
+          - generic [ref=e60]:
+            - generic [ref=e61]: Shop Name
+            - textbox "Shop Name" [ref=e62]:
+              - /placeholder: e.g., Auto Center
+          - generic [ref=e63]:
+            - generic [ref=e64]: Location (Cavite Area)
+            - combobox "Location (Cavite Area)" [ref=e65]:
+              - option "All Areas" [selected]
+              - option "Imus"
+              - option "Dasmarinas"
+              - option "Bacoor"
+              - option "Kawit"
+              - option "Rosario"
+              - option "Cavite City"
+              - option "Trece Martires"
+              - option "Tagaytay"
+          - generic [ref=e66]:
+            - generic [ref=e67]: Minimum Rating
+            - combobox "Minimum Rating" [ref=e68]:
+              - option "All Ratings" [selected]
+              - option "4.5+"
+              - option "4.0+"
+              - option "3.5+"
+              - option "3.0+"
+          - generic [ref=e69]:
+            - generic [ref=e70]: Service Type
+            - combobox "Service Type" [ref=e71]:
+              - option "All Services" [selected]
+              - option "Repair"
+              - option "Maintenance"
+              - option "Diagnostics"
+              - option "Parts Sales"
+              - option "Customization"
+          - generic [ref=e72]:
+            - generic [ref=e73]: Price Range
+            - combobox "Price Range" [ref=e74]:
+              - option "All Prices" [selected]
+              - option "Budget (₱0-₱5,000)"
+              - option "Standard (₱5,000-₱20,000)"
+              - option "Premium (₱20,000+)"
+        - generic [ref=e75]:
+          - button " Search Shops" [ref=e76] [cursor=pointer]:
+            - generic [ref=e77]: 
+            - text: Search Shops
+          - link "Reset Filters" [ref=e78] [cursor=pointer]:
+            - /url: customer_shops_search.php
+      - generic [ref=e80]:
+        - generic [ref=e81]: Found 3 shop(s)
+        - generic [ref=e82]:
+          - img "Bacoor Tire & Supply" [ref=e83]
+          - generic [ref=e84]:
+            - generic [ref=e85]: Bacoor Tire & Supply
+            - generic [ref=e86]:
+              - generic [ref=e87]: 
+              - text: Bacoor,
+          - generic [ref=e88]:
+            - generic [ref=e89]:
+              - generic [ref=e90]:
+                - generic [ref=e91]:
+                  - generic [ref=e92]: 
+                  - text: Phone
+                - generic [ref=e93]: N/A
+              - generic [ref=e94]:
+                - generic [ref=e95]:
+                  - generic [ref=e96]: 
+                  - text: Email
+                - generic [ref=e97]: N/A
+              - generic [ref=e98]:
+                - generic [ref=e99]:
+                  - generic [ref=e100]: 
+                  - text: Hours
+                - generic [ref=e101]: 8AM-6PM
+            - generic [ref=e102]:
+              - generic [ref=e103]:
+                - generic [ref=e105]: 
+                - generic [ref=e107]: 
+                - generic [ref=e109]: 
+                - generic [ref=e111]: 
+                - generic [ref=e113]: 
+              - generic [ref=e114]: 4 (0 reviews)
+            - generic [ref=e115]:
+              - generic [ref=e116]:
+                - generic [ref=e117]: 
+                - text: Services Offered
+              - generic [ref=e118]:
+                - generic [ref=e119]: Repair
+                - generic [ref=e120]: Maintenance
+                - generic [ref=e121]: Diagnostics
+                - generic [ref=e122]: Parts Sales
+            - generic [ref=e123]:
+              - generic [ref=e124]: 
+              - text: 88 Molino Blvd, Bacoor
+          - generic [ref=e125]:
+            - button " Contact" [ref=e126] [cursor=pointer]:
+              - generic [ref=e127]: 
+              - text: Contact
+            - button " Map" [ref=e128] [cursor=pointer]:
+              - generic [ref=e129]: 
+              - text: Map
+        - generic [ref=e130]:
+          - img "Cavite Auto Center" [ref=e131]
+          - generic [ref=e132]:
+            - generic [ref=e133]: Cavite Auto Center
+            - generic [ref=e134]:
+              - generic [ref=e135]: 
+              - text: Imus,
+          - generic [ref=e136]:
+            - generic [ref=e137]:
+              - generic [ref=e138]:
+                - generic [ref=e139]:
+                  - generic [ref=e140]: 
+                  - text: Phone
+                - generic [ref=e141]: N/A
+              - generic [ref=e142]:
+                - generic [ref=e143]:
+                  - generic [ref=e144]: 
+                  - text: Email
+                - generic [ref=e145]: N/A
+              - generic [ref=e146]:
+                - generic [ref=e147]:
+                  - generic [ref=e148]: 
+                  - text: Hours
+                - generic [ref=e149]: 8AM-6PM
+            - generic [ref=e150]:
+              - generic [ref=e151]:
+                - generic [ref=e153]: 
+                - generic [ref=e155]: 
+                - generic [ref=e157]: 
+                - generic [ref=e159]: 
+                - generic [ref=e161]: 
+              - generic [ref=e162]: 4 (0 reviews)
+            - generic [ref=e163]:
+              - generic [ref=e164]:
+                - generic [ref=e165]: 
+                - text: Services Offered
+              - generic [ref=e166]:
+                - generic [ref=e167]: Repair
+                - generic [ref=e168]: Maintenance
+                - generic [ref=e169]: Diagnostics
+                - generic [ref=e170]: Parts Sales
+            - generic [ref=e171]:
+              - generic [ref=e172]: 
+              - text: 123 Aguinaldo Hwy, Imus
+          - generic [ref=e173]:
+            - button " Contact" [ref=e174] [cursor=pointer]:
+              - generic [ref=e175]: 
+              - text: Contact
+            - button " Map" [ref=e176] [cursor=pointer]:
+              - generic [ref=e177]: 
+              - text: Map
+        - generic [ref=e178]:
+          - img "Dasma Car Care" [ref=e179]
+          - generic [ref=e180]:
+            - generic [ref=e181]: Dasma Car Care
+            - generic [ref=e182]:
+              - generic [ref=e183]: 
+              - text: Dasmarinas,
+          - generic [ref=e184]:
+            - generic [ref=e185]:
+              - generic [ref=e186]:
+                - generic [ref=e187]:
+                  - generic [ref=e188]: 
+                  - text: Phone
+                - generic [ref=e189]: N/A
+              - generic [ref=e190]:
+                - generic [ref=e191]:
+                  - generic [ref=e192]: 
+                  - text: Email
+                - generic [ref=e193]: N/A
+              - generic [ref=e194]:
+                - generic [ref=e195]:
+                  - generic [ref=e196]: 
+                  - text: Hours
+                - generic [ref=e197]: 8AM-6PM
+            - generic [ref=e198]:
+              - generic [ref=e199]:
+                - generic [ref=e201]: 
+                - generic [ref=e203]: 
+                - generic [ref=e205]: 
+                - generic [ref=e207]: 
+                - generic [ref=e209]: 
+              - generic [ref=e210]: 4 (0 reviews)
+            - generic [ref=e211]:
+              - generic [ref=e212]:
+                - generic [ref=e213]: 
+                - text: Services Offered
+              - generic [ref=e214]:
+                - generic [ref=e215]: Repair
+                - generic [ref=e216]: Maintenance
+                - generic [ref=e217]: Diagnostics
+                - generic [ref=e218]: Parts Sales
+            - generic [ref=e219]:
+              - generic [ref=e220]: 
+              - text: 45 Governor Dr, Dasmarinas
+          - generic [ref=e221]:
+            - button " Contact" [ref=e222] [cursor=pointer]:
+              - generic [ref=e223]: 
+              - text: Contact
+            - button " Map" [ref=e224] [cursor=pointer]:
+              - generic [ref=e225]: 
+              - text: Map

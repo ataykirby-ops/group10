@@ -1,0 +1,11 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Redirect physical assets and old PHP files correctly without matching the new MVC route
+    # If a valid file or directory exists in root, serve it directly
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+
+    # Otherwise forward all requests to the new public index
+    RewriteRule ^(.*)$ public/index.php/$1 [L]
+</IfModule>

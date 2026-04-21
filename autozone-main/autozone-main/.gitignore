@@ -1,0 +1,33 @@
+# Dependencies
+/vendor/
+/node_modules/
+
+# Vite build output
+/public/build/
+
+# Environment / local config overrides
+.env
+.env.local
+
+# Lock files (keep pnpm-lock.yaml, ignore npm)
+package-lock.json
+
+# XAMPP / OS artefacts
+*.log
+Thumbs.db
+.DS_Store
+
+# PHPStorm / VSCode local settings
+.idea/
+.vscode/settings.json
+*.code-workspace
+
+# Database dumps with real data (keep schema files)
+suppliers_backup.sql
+
+# Scripts output
+scan_db_errors
+.vercel
+composer.phar
+output/*.apk
+mobile/attendance-mobile/node_modules/

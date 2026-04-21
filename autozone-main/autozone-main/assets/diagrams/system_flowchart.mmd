@@ -1,0 +1,128 @@
+flowchart TD
+  %% Actors
+  subgraph Guest[Guest]
+    G_home["Home\nindex.php"]
+    G_register["Register\ncustomer_register.php / register.php"]
+    G_login["Login\ncustomer_login.php / admin_login.php"]
+  end
+
+  subgraph Auth[Authentication]
+    AuthService["RBAC / Auth\nincludes/rbac.php / modules/login.php"]
+    EmailService["Email / SMTP\nincludes/smtp.php"]
+    PaymentGW["Payment Gateway\n(External API)"]
+  end
+
+  subgraph Customer[Customer Flow]
+    C_dashboard["Dashboard\ncustomer_dashboard.php"]
+    C_search["Search Shops\ncustomer_shops_search.php"]
+    C_products["Products\ncustomer_shop_products.php"]
+    C_book["Book Service\ncustomer_book_service.php"]
+    C_cart["Cart / Booking Summary"]
+    C_checkout["Checkout\ncustomer_checkout.php"]
+    C_confirm["Order Confirmation\ncustomer_order_confirmation.php"]
+    C_orders["My Bookings\ncustomer_bookings.php"]
+    C_review["Leave Review\ncustomer_leave_review.php"]
+  end
+
+  subgraph Admin[Admin Flow]
+    A_dashboard["Admin Dashboard\nadmin_dashboard.php"]
+    A_employees["Employees\nadmin_employees.php"]
+    A_inventory["Inventory\ninventory_dashboard.php / modules/inventory_actions.php"]
+    A_proc["Procurement\nprocurement_dashboard.php / modules/procurement_actions.php"]
+    A_accounts["Accounting\naccounting_dashboard.php / modules/accounting_actions.php"]
+    A_hr["HR\nhr_dashboard.php / modules/hr_actions.php"]    
+  end
+
+  subgraph CRM[CRM Flow]
+    CRM_leads["Lead Capture\ncrm_leads.php / modules/crm_actions.php"]
+    CRM_assign["Assign / Follow-up"]
+  end
+
+  subgraph Services[System Services]
+    Modules["Action Modules\nmodules/*.php"]
+    APIs["APIs\napi/*.php"]
+    DB[(Database)\ndatabase/database.sql / config/Database.php]
+    Files["Static Assets\nassets/"]
+  end
+
+  %% Registration/Login expanded
+  G_register -->|submit registration| Modules
+  Modules -->|create user record| DB
+  Modules -->|send verification email| EmailService
+  EmailService -->|verification link| G_register
+  G_login -->|submit creds| AuthService
+  AuthService -->|validate| DB
+  AuthService -->|on success| C_dashboard
+  AuthService -->|admin success| A_dashboard
+
+  %% Booking & Checkout detailed flow
+  C_dashboard --> C_search
+  C_search --> C_products
+  C_products --> C_book
+  C_book --> C_cart
+  C_cart -->|start checkout| C_checkout
+  C_checkout -->|create tentative order| Modules
+  Modules -->|reserve inventory| DB
+  Modules -->|call payment gateway| PaymentGW
+  PaymentGW -->|payment success| Modules
+  Modules -->|finalize order (status=paid)| DB
+  Modules -->|send confirmation| EmailService
+  EmailService --> C_confirm
+  C_confirm --> C_orders
+  C_orders --> C_review
+
+  %% Admin inventory/procurement
+  A_inventory -->|create item / update stock| Modules
+  Modules --> DB
+  A_inventory -->|request restock| A_proc
+  A_proc -->|create PO| Modules
+  Modules -->|send PO to supplier (email/API)| EmailService
+  Modules --> DB
+  A_proc -->|receive supplier confirmation| Modules
+  Modules -->|update stock| DB
+
+  %% HR leave flow
+  C_dashboard -->|submit leave| Modules
+  Modules -->|create leave request| DB
+  Modules -->|notify manager| EmailService
+  A_hr -->|manager reviews| Modules
+  Modules -->|approve/reject| DB
+  Modules -->|notify employee| EmailService
+
+  %% CRM lead handling
+  CRM_leads -->|capture lead| Modules
+  Modules --> DB
+  Modules --> CRM_assign
+  CRM_assign -->|follow-up logged| Modules
+  Modules --> DB
+  CRM_assign -->|convert to customer| Modules
+  Modules --> DB
+
+  %% Accounting flow
+  Modules -->|create invoice| DB
+  A_accounts -->|review invoices| Modules
+  Modules -->|record payment| DB
+  Modules -->|generate report| A_accounts
+
+  %% Cross-cutting services
+  C_dashboard --> Files
+  A_dashboard --> Files
+  Modules --> APIs
+  APIs --> DB
+  Modules --> AuthService
+  AuthService --> DB
+
+  %% Example module bindings
+  Modules --> M_customer["Customer modules\nmodules/customer_register_submit.php\nmodules/customer_login_submit.php"]
+  Modules --> M_booking["Booking modules\nmodules/customer_book_service_submit.php\nmodules/customer_checkout_submit.php"]
+  Modules --> M_inventory["Inventory modules\nmodules/inventory_actions.php"]
+  Modules --> M_proc["Procurement modules\nmodules/procurement_actions.php"]
+  Modules --> M_hr["HR modules\nmodules/hr_actions.php"]
+  Modules --> M_crm["CRM modules\nmodules/crm_actions.php"]
+  Modules --> M_accounting["Accounting modules\nmodules/accounting_actions.php"]
+
+  style Guest fill:#fef2d8,stroke:#333
+  style Customer fill:#e8f8f5,stroke:#333
+  style Admin fill:#e9eefc,stroke:#333
+  style CRM fill:#fff0f6,stroke:#333
+  style Services fill:#f3f4f6,stroke:#333

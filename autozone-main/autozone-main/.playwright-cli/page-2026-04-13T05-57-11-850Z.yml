@@ -1,0 +1,142 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - heading " Cavite Auto" [level=2] [ref=e4]:
+        - generic [ref=e5]: 
+        - text: Cavite Auto
+      - paragraph [ref=e6]: Supplies & Services
+    - list [ref=e7]:
+      - listitem [ref=e8]:
+        - link " Dashboard" [ref=e9] [cursor=pointer]:
+          - /url: /jc/customer_dashboard.php
+          - generic [ref=e11]: 
+          - text: Dashboard
+      - listitem [ref=e12]:
+        - link " Find Shops" [ref=e13] [cursor=pointer]:
+          - /url: /jc/customer_shops_search.php
+          - generic [ref=e15]: 
+          - text: Find Shops
+      - listitem [ref=e16]:
+        - link " Shop Products" [ref=e17] [cursor=pointer]:
+          - /url: /jc/customer_shop_products.php
+          - generic [ref=e19]: 
+          - text: Shop Products
+      - listitem [ref=e20]:
+        - link " Book Service" [ref=e21] [cursor=pointer]:
+          - /url: /jc/customer_book_service.php
+          - generic [ref=e23]: 
+          - text: Book Service
+      - listitem [ref=e24]:
+        - link " My Bookings" [ref=e25] [cursor=pointer]:
+          - /url: /jc/customer_bookings.php
+          - generic [ref=e27]: 
+          - text: My Bookings
+      - listitem [ref=e28]:
+        - link " Cart" [ref=e29] [cursor=pointer]:
+          - /url: /jc/customer_checkout.php
+          - generic [ref=e31]: 
+          - text: Cart
+      - listitem [ref=e32]:
+        - link " Logout" [ref=e33] [cursor=pointer]:
+          - /url: /jc/modules/customer_logout.php
+          - generic [ref=e35]: 
+          - text: Logout
+  - generic [ref=e36]:
+    - generic [ref=e37]:
+      - generic [ref=e39]:
+        - generic [ref=e40]: 
+        - textbox "Search system..." [ref=e41]
+      - generic [ref=e42]:
+        - generic [ref=e43]:
+          - generic [ref=e45]: 
+          - generic [ref=e46]:
+            - generic [ref=e47]: Codex Customer
+            - generic [ref=e48]: Customer
+        - button " Logout" [ref=e49] [cursor=pointer]:
+          - generic [ref=e50]: 
+          - text: Logout
+    - generic [ref=e52]:
+      - generic [ref=e53]:
+        - generic [ref=e55]: 
+        - generic [ref=e56]: Order Placed Successfully!
+        - generic [ref=e57]: Thank you for your purchase. We've received your order and will prepare it for delivery.
+      - generic [ref=e58]:
+        - generic [ref=e59]:
+          - generic [ref=e60]: Order Number
+          - generic [ref=e61]: "#46"
+        - generic [ref=e62]:
+          - generic [ref=e63]: Order Date
+          - generic [ref=e64]: April 13, 2026
+      - generic [ref=e65]:
+        - generic [ref=e66]:
+          - generic [ref=e67]: 
+          - text: What's Next?
+        - list [ref=e68]:
+          - listitem [ref=e69]: ✓ We'll confirm your order and process payment shortly
+          - listitem [ref=e70]: ✓ Your items will be packed and ready to ship in 24-48 hours
+          - listitem [ref=e71]: ✓ You'll receive a tracking number via email
+          - listitem [ref=e72]: "✓ Estimated delivery: 2-3 business days"
+      - generic [ref=e73]:
+        - generic [ref=e74]:
+          - generic [ref=e75]: 
+          - text: Order Items
+        - table [ref=e76]:
+          - rowgroup [ref=e77]:
+            - row "Product Quantity Unit Price Subtotal" [ref=e78]:
+              - columnheader "Product" [ref=e79]
+              - columnheader "Quantity" [ref=e80]
+              - columnheader "Unit Price" [ref=e81]
+              - columnheader "Subtotal" [ref=e82]
+          - rowgroup [ref=e83]:
+            - row "Oil Filter (General) 1 ₱350.00 ₱350.00" [ref=e84]:
+              - cell "Oil Filter (General)" [ref=e85]
+              - cell "1" [ref=e86]
+              - cell "₱350.00" [ref=e87]
+              - cell "₱350.00" [ref=e88]
+        - generic [ref=e89]:
+          - generic [ref=e90]:
+            - generic [ref=e91]: Subtotal
+            - generic [ref=e92]: ₱350.00
+          - generic [ref=e93]:
+            - generic [ref=e94]: Tax (12%)
+            - generic [ref=e95]: ₱42.00
+          - generic [ref=e96]:
+            - generic [ref=e97]: Shipping
+            - generic [ref=e98]: ₱200.00
+          - generic [ref=e99]:
+            - generic [ref=e100]: Total Amount
+            - generic [ref=e101]: ₱592.00
+      - generic [ref=e102]:
+        - generic [ref=e103]:
+          - generic [ref=e104]:
+            - generic [ref=e105]: 
+            - text: Customer Information
+          - generic [ref=e106]:
+            - generic [ref=e107]: Name
+            - generic [ref=e108]: Codex Customer
+          - generic [ref=e109]:
+            - generic [ref=e110]: Email
+            - generic [ref=e111]: codex.customer.2026041301@example.local
+          - generic [ref=e113]: Phone
+        - generic [ref=e114]:
+          - generic [ref=e115]:
+            - generic [ref=e116]: 
+            - text: Delivery Information
+          - generic [ref=e117]:
+            - generic [ref=e118]: Delivery Address
+            - generic [ref=e119]: 123 Test Street, Imus
+          - generic [ref=e120]:
+            - generic [ref=e121]: Payment Method
+            - generic [ref=e122]: Cash on delivery
+          - generic [ref=e123]:
+            - generic [ref=e124]: Order Status
+            - generic [ref=e126]: Pending
+      - generic [ref=e127]:
+        - link " Back to Dashboard" [ref=e128] [cursor=pointer]:
+          - /url: customer_dashboard.php
+          - generic [ref=e129]: 
+          - text: Back to Dashboard
+        - link " Continue Shopping" [ref=e130] [cursor=pointer]:
+          - /url: customer_shop_products.php
+          - generic [ref=e131]: 
+          - text: Continue Shopping

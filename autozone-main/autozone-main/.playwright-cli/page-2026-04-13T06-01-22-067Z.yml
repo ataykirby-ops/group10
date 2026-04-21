@@ -1,0 +1,139 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - heading " Cavite Auto" [level=2] [ref=e4]:
+        - generic [ref=e5]: 
+        - text: Cavite Auto
+      - paragraph [ref=e6]: Supplies & Services
+    - list [ref=e7]:
+      - listitem [ref=e8]:
+        - link " Dashboard" [ref=e9] [cursor=pointer]:
+          - /url: /jc/dashboard.php
+          - generic [ref=e11]: 
+          - text: Dashboard
+      - listitem [ref=e12]:
+        - link " Inventory" [ref=e13] [cursor=pointer]:
+          - /url: /jc/modules/supplies/supplies.php
+          - generic [ref=e15]: 
+          - text: Inventory
+      - listitem [ref=e16]:
+        - link " Services" [ref=e17] [cursor=pointer]:
+          - /url: /jc/modules/services/services.php
+          - generic [ref=e19]: 
+          - text: Services
+      - listitem [ref=e20]:
+        - link " Shop Map" [ref=e21] [cursor=pointer]:
+          - /url: /jc/modules/shops/shops_map.php
+          - generic [ref=e23]: 
+          - text: Shop Map
+      - listitem [ref=e24]:
+        - link " Suppliers" [ref=e25] [cursor=pointer]:
+          - /url: /jc/modules/suppliers/suppliers.php
+          - generic [ref=e27]: 
+          - text: Suppliers
+      - listitem [ref=e28]:
+        - link " CRM" [ref=e29] [cursor=pointer]:
+          - /url: /jc/admin/crm
+          - generic [ref=e31]: 
+          - text: CRM
+      - listitem [ref=e32]:
+        - link " HR" [ref=e33] [cursor=pointer]:
+          - /url: /jc/admin/hr
+          - generic [ref=e35]: 
+          - text: HR
+      - listitem [ref=e36]:
+        - link " Procurement" [ref=e37] [cursor=pointer]:
+          - /url: /jc/admin/procurement
+          - generic [ref=e39]: 
+          - text: Procurement
+      - listitem [ref=e40]:
+        - link " Accounting" [ref=e41] [cursor=pointer]:
+          - /url: /jc/admin/accounting
+          - generic [ref=e43]: 
+          - text: Accounting
+      - listitem [ref=e44]:
+        - link " Customers" [ref=e45] [cursor=pointer]:
+          - /url: /jc/modules/customers/customers.php
+          - generic [ref=e47]: 
+          - text: Customers
+      - listitem [ref=e48]:
+        - link " Orders" [ref=e49] [cursor=pointer]:
+          - /url: /jc/modules/orders/orders.php
+          - generic [ref=e51]: 
+          - text: Orders
+      - listitem [ref=e52]:
+        - link " Bookings" [ref=e53] [cursor=pointer]:
+          - /url: /jc/admin/bookings
+          - generic [ref=e55]: 
+          - text: Bookings
+      - listitem [ref=e56]:
+        - link " Service History" [ref=e57] [cursor=pointer]:
+          - /url: /jc/modules/service_history/service_history.php
+          - generic [ref=e59]: 
+          - text: Service History
+      - listitem [ref=e60]:
+        - link " Reports" [ref=e61] [cursor=pointer]:
+          - /url: /jc/modules/reports/reports.php
+          - generic [ref=e63]: 
+          - text: Reports
+      - listitem [ref=e64]:
+        - link " Direct Ordering" [ref=e65] [cursor=pointer]:
+          - /url: /jc/modules/dss/dss.php
+          - generic [ref=e67]: 
+          - text: Direct Ordering
+      - listitem [ref=e68]:
+        - link " Access Control" [ref=e69] [cursor=pointer]:
+          - /url: /jc/settings/roles
+          - generic [ref=e71]: 
+          - text: Access Control
+      - listitem [ref=e72]:
+        - link " Logout" [ref=e73] [cursor=pointer]:
+          - /url: /jc/modules/logout.php
+          - generic [ref=e75]: 
+          - text: Logout
+  - generic [ref=e76]:
+    - generic [ref=e77]:
+      - generic [ref=e79]:
+        - generic [ref=e80]: 
+        - textbox "Search system..." [ref=e81]
+      - generic [ref=e82]:
+        - button " 2" [ref=e83] [cursor=pointer]:
+          - generic [ref=e84]: 
+          - generic [ref=e85]: "2"
+        - generic [ref=e86]:
+          - generic [ref=e88]: 
+          - generic [ref=e89]:
+            - generic [ref=e90]: Test Admin (CI)
+            - generic [ref=e91]: Admin
+        - button " Logout" [ref=e92] [cursor=pointer]:
+          - generic [ref=e93]: 
+          - text: Logout
+    - generic [ref=e94]:
+      - heading " CRM Dashboard" [level=1] [ref=e96]:
+        - generic [ref=e97]: 
+        - text: CRM Dashboard
+      - generic [ref=e98]:
+        - generic [ref=e99]:
+          - generic [ref=e100]: Total Leads
+          - generic [ref=e101]: "8"
+        - generic [ref=e102]:
+          - generic [ref=e103]: Interactions (30d)
+          - generic [ref=e104]: "10"
+        - generic [ref=e105]:
+          - generic [ref=e106]: Orders (30d)
+          - generic [ref=e107]: "31"
+        - generic [ref=e108]:
+          - generic [ref=e109]: Bookings (30d)
+          - generic [ref=e110]: "3"
+      - generic [ref=e111]:
+        - link " Leads" [ref=e112] [cursor=pointer]:
+          - /url: /jc/admin/crm/leads
+          - generic [ref=e114]: 
+          - generic [ref=e115]: Leads
+        - link " Interactions" [ref=e116] [cursor=pointer]:
+          - /url: /jc/admin/crm/interactions
+          - generic [ref=e118]: 
+          - generic [ref=e119]: Interactions
+      - generic [ref=e120]:
+        - heading "Most Active Customers (30 Days)" [level=3] [ref=e121]
+        - paragraph [ref=e122]: No CRM-linked customer activity yet.

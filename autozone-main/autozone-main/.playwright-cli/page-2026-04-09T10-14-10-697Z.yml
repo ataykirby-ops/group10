@@ -1,0 +1,63 @@
+- main [ref=e2]:
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e5]: CASS
+      - generic [ref=e6]:
+        - generic [ref=e7]: Cavite Auto Supplies & Services
+        - generic [ref=e8]: Operations portal for staff, managers, and owners
+    - generic [ref=e9]:
+      - generic [ref=e10]:
+        - generic [ref=e11]: 
+        - text: Team operations
+      - heading "Step into the workspace that keeps the shop floor moving." [level=1] [ref=e12]
+      - paragraph [ref=e13]: Access inventory, supplier coordination, bookings, and customer activity from one premium dashboard experience.
+    - list [ref=e14]:
+      - listitem [ref=e15]:
+        - generic [ref=e16]: 
+        - text: Built for front desk coordination and owner-level visibility.
+      - listitem [ref=e17]:
+        - generic [ref=e18]: 
+        - text: Clean access path for multi-role teams.
+      - listitem [ref=e19]:
+        - generic [ref=e20]: 
+        - text: Designed to feel calmer and faster at the point of work.
+    - generic [ref=e21]:
+      - generic [ref=e22]:
+        - generic [ref=e23]: Daily Flow
+        - text: See operations without visual clutter.
+      - generic [ref=e24]:
+        - generic [ref=e25]: Role-Aware
+        - text: Login routes match staff responsibilities.
+      - generic [ref=e26]:
+        - generic [ref=e27]: Secure
+        - text: CSRF-protected and session-backed access.
+  - generic [ref=e28]:
+    - generic [ref=e29]:
+      - generic [ref=e30]: Operations portal
+      - heading "Sign in to the team workspace" [level=2] [ref=e31]
+      - paragraph [ref=e32]: Use your staff, manager, or owner credentials to continue.
+    - navigation "Team auth navigation" [ref=e33]:
+      - generic [ref=e34]:
+        - generic [ref=e35]: 
+        - generic [ref=e36]: Login
+      - link " Owner setup" [ref=e37] [cursor=pointer]:
+        - /url: /jc/admin_register.php
+        - generic [ref=e38]: 
+        - generic [ref=e39]: Owner setup
+    - generic [ref=e40]:
+      - generic [ref=e41]:
+        - generic [ref=e42]: Email address
+        - textbox "Email address" [ref=e43]:
+          - /placeholder: admin@caviteauto.local
+      - generic [ref=e44]:
+        - generic [ref=e45]: Password
+        - textbox "Password" [ref=e46]:
+          - /placeholder: Enter your password
+        - button "Toggle password visibility" [ref=e47] [cursor=pointer]:
+          - generic [ref=e48]: 
+      - button "Open workspace" [ref=e49] [cursor=pointer]
+    - generic [ref=e50]:
+      - link "Switch to customer access" [ref=e51] [cursor=pointer]:
+        - /url: /jc/index.php
+      - link "Forgot password?" [ref=e52] [cursor=pointer]:
+        - /url: /jc/forgot_password.php

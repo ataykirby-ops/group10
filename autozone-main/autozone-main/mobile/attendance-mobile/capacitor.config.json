@@ -1,0 +1,11 @@
+{
+  "appId": "com.jc.attendance",
+  "appName": "JC Attendance",
+  "webDir": "www",
+  "server": {
+    "cleartext": true,
+    "allowNavigation": [
+      "*"
+    ]
+  }
+}

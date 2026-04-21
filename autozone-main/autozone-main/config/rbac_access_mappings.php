@@ -1,0 +1,22 @@
+<?php
+return [
+    ['/dashboard', 'dashboard.view'],
+    ['/admin/crm', 'crm.view'],
+    ['/admin/hr', 'hr.view'],
+    ['/admin/procurement', 'procurement.view'],
+    ['/admin/accounting', 'accounting.view'],
+    ['/admin/bookings', 'services.view'],
+    ['/admin/reviews/moderation', 'reviews.view'],
+    ['/modules/supplies', 'inventory.view'],
+    ['/modules/services', 'services.view'],
+    ['/modules/orders', 'orders.view'],
+    ['/modules/customers', 'customers.view'],
+    ['/modules/reports', 'reports.view'],
+    ['/modules/service_history', 'service_history.view'],
+    ['/crm_dashboard.php', 'crm.view'],
+    ['/hr_dashboard.php', 'hr.view'],
+    ['/procurement_dashboard.php', 'procurement.view'],
+    ['/accounting_dashboard.php', 'accounting.view'],
+    ['/settings/roles', 'settings.view'],
+    ['/admin_reviews_moderation.php', 'reviews.view'],
+];

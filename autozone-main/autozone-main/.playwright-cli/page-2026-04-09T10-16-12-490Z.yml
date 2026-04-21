@@ -1,0 +1,64 @@
+- main [ref=e2]:
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e5]: CASS
+      - generic [ref=e6]:
+        - generic [ref=e7]: Cavite Auto Supplies & Services
+        - generic [ref=e8]: Team account creation for the service workspace
+    - generic [ref=e9]:
+      - generic [ref=e10]:
+        - generic [ref=e11]: 
+        - text: Team onboarding
+      - heading "Create a clean, secure login for your next team member." [level=1] [ref=e12]
+      - paragraph [ref=e13]: Start a new access account for the operations side of the platform, then sign in to inventory, bookings, and customer management.
+    - list [ref=e14]:
+      - listitem [ref=e15]:
+        - generic [ref=e16]: 
+        - text: Straightforward setup for new team access.
+      - listitem [ref=e17]:
+        - generic [ref=e18]: 
+        - text: Same polished system used across the login flow.
+      - listitem [ref=e19]:
+        - generic [ref=e20]: 
+        - text: Optimized for desktop onboarding and mobile follow-up.
+    - generic [ref=e21]:
+      - generic [ref=e22]:
+        - generic [ref=e23]: Fast setup
+        - text: Create the account and move straight into operations.
+      - generic [ref=e24]:
+        - generic [ref=e25]: Secure
+        - text: Password-protected access with tenant-aware onboarding.
+      - generic [ref=e26]:
+        - generic [ref=e27]: Consistent
+        - text: Matches the rest of the redesigned auth system.
+  - generic [ref=e28]:
+    - generic [ref=e29]:
+      - generic [ref=e30]: Create a team account
+      - heading "Set up access for the operations workspace" [level=2] [ref=e31]
+      - paragraph [ref=e32]: Complete the details below, then head back to sign in once the account is created.
+    - generic [ref=e33]:
+      - generic [ref=e34]:
+        - generic [ref=e35]: Full name
+        - textbox "Full name" [ref=e36]:
+          - /placeholder: Enter the team member's full name
+      - generic [ref=e37]:
+        - generic [ref=e38]: Email address
+        - textbox "Email address" [ref=e39]:
+          - /placeholder: name@caviteauto.local
+      - generic [ref=e40]:
+        - generic [ref=e41]: Password
+        - textbox "Password" [ref=e42]:
+          - /placeholder: Create a password
+        - button "Toggle password visibility" [ref=e43] [cursor=pointer]:
+          - generic [ref=e44]: 
+      - generic [ref=e45]:
+        - generic [ref=e46]: Confirm password
+        - textbox "Confirm password" [ref=e47]:
+          - /placeholder: Repeat the password
+        - button "Toggle confirm password visibility" [ref=e48] [cursor=pointer]:
+          - generic [ref=e49]: 
+      - button "Create account" [ref=e50] [cursor=pointer]
+    - generic [ref=e51]:
+      - generic [ref=e52]: Already have access?
+      - link "Return to sign in" [ref=e53] [cursor=pointer]:
+        - /url: index.php

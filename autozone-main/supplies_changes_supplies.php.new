@@ -1,0 +1,18 @@
+<?php
+if (session_status() === PHP_SESSION_NONE) { session_start(); }
+require_once __DIR__ . '/autozone-main/config/db.php';
+require_once __DIR__ . '/autozone-main/config/helpers.php';
+require_once __DIR__ . '/autozone-main/legacy_modules/modules/supplies/ProductModel.php';
+
+// This file is a copy of the updated legacy_modules/modules/supplies/supplies.php
+// It contains the new photo upload handling and can be used to replace the live file if needed.
+
+// Note: Paths in this standalone copy are adjusted; prefer committing the real file at
+// legacy_modules/modules/supplies/supplies.php which was already modified in-place.
+
+?>
+
+<?php
+// (content intentionally shortened; use the in-repo file at legacy_modules/modules/supplies/supplies.php)
+
+?>

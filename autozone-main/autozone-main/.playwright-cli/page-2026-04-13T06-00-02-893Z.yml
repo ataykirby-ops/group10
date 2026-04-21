@@ -1,0 +1,136 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - heading " Cavite Auto" [level=2] [ref=e4]:
+        - generic [ref=e5]: 
+        - text: Cavite Auto
+      - paragraph [ref=e6]: Supplies & Services
+    - list [ref=e7]:
+      - listitem [ref=e8]:
+        - link " Dashboard" [ref=e9] [cursor=pointer]:
+          - /url: /jc/customer_dashboard.php
+          - generic [ref=e11]: 
+          - text: Dashboard
+      - listitem [ref=e12]:
+        - link " Find Shops" [ref=e13] [cursor=pointer]:
+          - /url: /jc/customer_shops_search.php
+          - generic [ref=e15]: 
+          - text: Find Shops
+      - listitem [ref=e16]:
+        - link " Shop Products" [ref=e17] [cursor=pointer]:
+          - /url: /jc/customer_shop_products.php
+          - generic [ref=e19]: 
+          - text: Shop Products
+      - listitem [ref=e20]:
+        - link " Book Service" [ref=e21] [cursor=pointer]:
+          - /url: /jc/customer_book_service.php
+          - generic [ref=e23]: 
+          - text: Book Service
+      - listitem [ref=e24]:
+        - link " My Bookings" [ref=e25] [cursor=pointer]:
+          - /url: /jc/customer_bookings.php
+          - generic [ref=e27]: 
+          - text: My Bookings
+      - listitem [ref=e28]:
+        - link " Cart" [ref=e29] [cursor=pointer]:
+          - /url: /jc/customer_checkout.php
+          - generic [ref=e31]: 
+          - text: Cart
+      - listitem [ref=e32]:
+        - link " Logout" [ref=e33] [cursor=pointer]:
+          - /url: /jc/modules/customer_logout.php
+          - generic [ref=e35]: 
+          - text: Logout
+  - generic [ref=e36]:
+    - generic [ref=e37]:
+      - generic [ref=e39]:
+        - generic [ref=e40]: 
+        - textbox "Search system..." [ref=e41]
+      - generic [ref=e42]:
+        - generic [ref=e43]:
+          - generic [ref=e45]: 
+          - generic [ref=e46]:
+            - generic [ref=e47]: Codex Customer
+            - generic [ref=e48]: Customer
+        - button " Logout" [ref=e49] [cursor=pointer]:
+          - generic [ref=e50]: 
+          - text: Logout
+    - generic [ref=e52]:
+      - generic [ref=e53]:
+        - heading "Your Bookings and Orders" [level=1] [ref=e54]
+        - paragraph [ref=e55]: Track every service booking and product order in one place
+        - generic [ref=e56]:
+          - link "+ New Booking" [ref=e57] [cursor=pointer]:
+            - /url: customer_book_service.php
+            - generic [ref=e58]: +
+            - text: New Booking
+          - link " Shop Products" [ref=e59] [cursor=pointer]:
+            - /url: customer_shop_products.php
+            - generic [ref=e60]: 
+            - text: Shop Products
+          - link " Back to Dashboard" [ref=e61] [cursor=pointer]:
+            - /url: customer_dashboard.php
+            - generic [ref=e62]: 
+            - text: Back to Dashboard
+      - heading "Service Bookings" [level=2] [ref=e63]
+      - paragraph [ref=e64]: "Lifecycle: Pending -> Approved/Scheduled -> In Progress -> Completed"
+      - generic [ref=e66]:
+        - generic [ref=e67]:
+          - generic [ref=e68]:
+            - generic [ref=e69]: 
+            - text: BK-31
+          - generic [ref=e70]: Change Oil Package
+          - generic [ref=e71]: Pending
+        - generic [ref=e72]:
+          - generic [ref=e73]:
+            - generic [ref=e74]:
+              - generic [ref=e75]: Shop
+              - generic [ref=e76]: Cavite Auto Center
+              - generic [ref=e77]:
+                - generic [ref=e78]: 
+                - text: Imus
+            - generic [ref=e79]:
+              - generic [ref=e80]:
+                - generic [ref=e81]: 
+                - text: Date & Time
+              - generic [ref=e82]: Apr 14, 2026
+              - generic [ref=e83]: 10:00 AM
+            - generic [ref=e84]:
+              - generic [ref=e85]:
+                - generic [ref=e86]: 
+                - text: Estimated Cost
+              - generic [ref=e87]: ₱500.00
+            - generic [ref=e88]:
+              - generic [ref=e89]:
+                - generic [ref=e90]: 
+                - text: Shop Contact
+              - generic [ref=e91]: "09171234567"
+          - generic [ref=e92]:
+            - button " Cancel Booking" [ref=e93] [cursor=pointer]:
+              - generic [ref=e94]: 
+              - text: Cancel Booking
+            - button " Copy Phone" [ref=e95] [cursor=pointer]:
+              - generic [ref=e96]: 
+              - text: Copy Phone
+      - heading "Product Orders" [level=2] [ref=e97]
+      - paragraph [ref=e98]: "Lifecycle: Pending -> Confirmed -> Processing -> Ready for Pickup/Delivery -> Completed"
+      - generic [ref=e100]:
+        - generic [ref=e101]:
+          - generic [ref=e102]:
+            - generic [ref=e103]: 
+            - text: ORD-20260413-075710-DE7975
+          - generic [ref=e104]: Product Order
+          - generic [ref=e105]: Pending
+        - generic [ref=e107]:
+          - generic [ref=e108]:
+            - generic [ref=e109]: Shop
+            - generic [ref=e110]: Assigned Shop
+          - generic [ref=e111]:
+            - generic [ref=e112]: Order Date
+            - generic [ref=e113]: Apr 13, 2026
+          - generic [ref=e114]:
+            - generic [ref=e115]: Expected Delivery
+            - generic [ref=e116]: To be scheduled
+          - generic [ref=e117]:
+            - generic [ref=e118]: Total Amount
+            - generic [ref=e119]: ₱592.00

@@ -1,0 +1,171 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - heading " Cavite Auto" [level=2] [ref=e4]:
+        - generic [ref=e5]: 
+        - text: Cavite Auto
+      - paragraph [ref=e6]: Supplies & Services
+    - list [ref=e7]:
+      - listitem [ref=e8]:
+        - link " Dashboard" [ref=e9] [cursor=pointer]:
+          - /url: /jc/customer_dashboard.php
+          - generic [ref=e11]: 
+          - text: Dashboard
+      - listitem [ref=e12]:
+        - link " Find Shops" [ref=e13] [cursor=pointer]:
+          - /url: /jc/customer_shops_search.php
+          - generic [ref=e15]: 
+          - text: Find Shops
+      - listitem [ref=e16]:
+        - link " Shop Products" [ref=e17] [cursor=pointer]:
+          - /url: /jc/customer_shop_products.php
+          - generic [ref=e19]: 
+          - text: Shop Products
+      - listitem [ref=e20]:
+        - link " Book Service" [ref=e21] [cursor=pointer]:
+          - /url: /jc/customer_book_service.php
+          - generic [ref=e23]: 
+          - text: Book Service
+      - listitem [ref=e24]:
+        - link " My Bookings" [ref=e25] [cursor=pointer]:
+          - /url: /jc/customer_bookings.php
+          - generic [ref=e27]: 
+          - text: My Bookings
+      - listitem [ref=e28]:
+        - link " Cart" [ref=e29] [cursor=pointer]:
+          - /url: /jc/customer_checkout.php
+          - generic [ref=e31]: 
+          - text: Cart
+      - listitem [ref=e32]:
+        - link " Logout" [ref=e33] [cursor=pointer]:
+          - /url: /jc/modules/customer_logout.php
+          - generic [ref=e35]: 
+          - text: Logout
+  - generic [ref=e36]:
+    - generic [ref=e37]:
+      - generic [ref=e39]:
+        - generic [ref=e40]: 
+        - textbox "Search system..." [ref=e41]
+      - generic [ref=e42]:
+        - generic [ref=e43]:
+          - generic [ref=e45]: 
+          - generic [ref=e46]:
+            - generic [ref=e47]: Codex Customer
+            - generic [ref=e48]: Customer
+        - button " Logout" [ref=e49] [cursor=pointer]:
+          - generic [ref=e50]: 
+          - text: Logout
+    - generic [ref=e51]:
+      - generic [ref=e52]:
+        - heading "Customer Dashboard" [level=1] [ref=e53]
+        - paragraph [ref=e54]: Welcome back, Codex!
+      - generic [ref=e55]:
+        - generic [ref=e56]:
+          - generic [ref=e57]:
+            - generic [ref=e58]: Total Orders
+            - generic [ref=e60]: 
+          - generic [ref=e61]: "1"
+          - generic [ref=e62]: All orders placed
+        - generic [ref=e63]:
+          - generic [ref=e64]:
+            - generic [ref=e65]: Total Spent
+            - generic [ref=e67]: 
+          - generic [ref=e68]: PHP 592.00
+          - generic [ref=e69]: Total amount spent
+        - generic [ref=e70]:
+          - generic [ref=e71]:
+            - generic [ref=e72]: Active Bookings
+            - generic [ref=e74]: 
+          - generic [ref=e75]: "0"
+          - generic [ref=e76]: Upcoming and in-progress
+        - generic [ref=e77]:
+          - generic [ref=e78]:
+            - generic [ref=e79]: Services Done
+            - generic [ref=e81]: 
+          - generic [ref=e82]: "0"
+          - generic [ref=e83]: Completed services
+      - heading " Recent Orders" [level=2] [ref=e84]:
+        - generic [ref=e85]: 
+        - text: Recent Orders
+      - table [ref=e87]:
+        - rowgroup [ref=e88]:
+          - row "Order ID Date Items Total Status" [ref=e89]:
+            - columnheader "Order ID" [ref=e90]
+            - columnheader "Date" [ref=e91]
+            - columnheader "Items" [ref=e92]
+            - columnheader "Total" [ref=e93]
+            - columnheader "Status" [ref=e94]
+        - rowgroup [ref=e95]:
+          - row "#46 Apr 13, 2026 1 items PHP 592.00 Pending" [ref=e96]:
+            - cell "#46" [ref=e97]
+            - cell "Apr 13, 2026" [ref=e98]
+            - cell "1 items" [ref=e99]
+            - cell "PHP 592.00" [ref=e100]
+            - cell "Pending" [ref=e101]:
+              - generic [ref=e102]: Pending
+      - heading " Recommended for You" [level=2] [ref=e103]:
+        - generic [ref=e104]: 
+        - text: Recommended for You
+      - generic [ref=e105]:
+        - generic [ref=e106]:
+          - generic [ref=e108]: 
+          - heading "Synthetic Motor Oil 1L" [level=4] [ref=e109]
+          - paragraph [ref=e110]: PHP 850.00
+          - link "View" [ref=e111] [cursor=pointer]:
+            - /url: /jc/customer_shop_products.php?id=1
+        - generic [ref=e112]:
+          - generic [ref=e114]: 
+          - heading "Brake Pads (Front)" [level=4] [ref=e115]
+          - paragraph [ref=e116]: PHP 1,200.00
+          - link "View" [ref=e117] [cursor=pointer]:
+            - /url: /jc/customer_shop_products.php?id=3
+        - generic [ref=e118]:
+          - generic [ref=e120]: 
+          - heading "Wiper Blades 22\"" [level=4] [ref=e121]
+          - paragraph [ref=e122]: PHP 450.00
+          - link "View" [ref=e123] [cursor=pointer]:
+            - /url: /jc/customer_shop_products.php?id=6
+        - generic [ref=e124]:
+          - generic [ref=e126]: 
+          - heading "Tire 185/65 R15" [level=4] [ref=e127]
+          - paragraph [ref=e128]: PHP 3,200.00
+          - link "View" [ref=e129] [cursor=pointer]:
+            - /url: /jc/customer_shop_products.php?id=5
+        - generic [ref=e130]:
+          - generic [ref=e132]: 
+          - heading "Car Battery 1SM" [level=4] [ref=e133]
+          - paragraph [ref=e134]: PHP 4,500.00
+          - link "View" [ref=e135] [cursor=pointer]:
+            - /url: /jc/customer_shop_products.php?id=4
+      - heading " My Bookings" [level=2] [ref=e136]:
+        - generic [ref=e137]: 
+        - text: My Bookings
+      - paragraph [ref=e140]:
+        - generic [ref=e141]: 
+        - text: No bookings yet.
+        - link "Book a service" [ref=e142] [cursor=pointer]:
+          - /url: /jc/customer_book_service.php
+      - heading " Find Trusted Auto Shops" [level=2] [ref=e143]:
+        - generic [ref=e144]: 
+        - text: Find Trusted Auto Shops
+      - generic [ref=e145]:
+        - paragraph [ref=e146]: Search and filter trusted automotive shops in Cavite by location, rating, and service type.
+        - link "Explore Shops" [ref=e147] [cursor=pointer]:
+          - /url: /jc/customer_shops_search.php
+      - heading " Personal Information" [level=2] [ref=e148]:
+        - generic [ref=e149]: 
+        - text: Personal Information
+      - generic [ref=e150]:
+        - generic [ref=e151]:
+          - generic [ref=e152]:
+            - generic [ref=e153]: Full Name
+            - generic [ref=e154]: Codex Customer
+          - generic [ref=e155]:
+            - generic [ref=e156]: Email
+            - generic [ref=e157]: codex.customer.2026041301@example.local
+          - generic [ref=e159]: Phone
+          - generic [ref=e161]: Address
+          - generic [ref=e163]: City
+          - generic [ref=e165]: Vehicle
+        - link "Edit Profile" [ref=e167] [cursor=pointer]:
+          - /url: /jc/customer_edit_profile.php

@@ -1,0 +1,65 @@
+- main [ref=e2]:
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e5]: CASS
+      - generic [ref=e6]:
+        - generic [ref=e7]: Cavite Auto Supplies & Services
+        - generic [ref=e8]: Customer service access for bookings, orders, and follow-ups
+    - generic [ref=e9]:
+      - generic [ref=e10]:
+        - generic [ref=e11]: 
+        - text: Customer access
+      - heading "Pick up where your last visit left off." [level=1] [ref=e12]
+      - paragraph [ref=e13]: Sign in to review your bookings, manage your cart, leave service feedback, and keep your vehicle details ready for the next appointment.
+    - list [ref=e14]:
+      - listitem [ref=e15]:
+        - generic [ref=e16]: 
+        - text: Faster repeat bookings with your profile already in place.
+      - listitem [ref=e17]:
+        - generic [ref=e18]: 
+        - text: Clear links back to parts, services, and order history.
+      - listitem [ref=e19]:
+        - generic [ref=e20]: 
+        - text: A calmer mobile experience for customers checking in on the go.
+    - generic [ref=e21]:
+      - generic [ref=e22]:
+        - generic [ref=e23]: Bookings
+        - text: Schedule and track service visits more easily.
+      - generic [ref=e24]:
+        - generic [ref=e25]: Orders
+        - text: Check product activity without extra calls.
+      - generic [ref=e26]:
+        - generic [ref=e27]: Reviews
+        - text: Share service feedback after completed work.
+  - generic [ref=e28]:
+    - generic [ref=e29]:
+      - generic [ref=e30]: Customer portal
+      - heading "Sign in to your service account" [level=2] [ref=e31]
+      - paragraph [ref=e32]: Use the same account you created for booking services, shopping parts, and tracking your activity.
+    - generic [ref=e33]:
+      - generic [ref=e34]:
+        - generic [ref=e35]: Email address
+        - textbox "Email address" [active] [ref=e36]:
+          - /placeholder: your@email.com
+      - generic [ref=e37]:
+        - generic [ref=e38]: Password
+        - textbox "Password" [ref=e39]:
+          - /placeholder: Enter your password
+        - button "Toggle password visibility" [ref=e40] [cursor=pointer]:
+          - generic [ref=e41]: 
+      - generic [ref=e42]:
+        - generic [ref=e43]:
+          - checkbox "Remember me" [ref=e44]
+          - generic [ref=e45]: Remember me
+        - link "Forgot password?" [ref=e46] [cursor=pointer]:
+          - /url: /jc/customer_forgot_password.php
+      - button "Sign in" [ref=e47] [cursor=pointer]
+    - generic [ref=e48]:
+      - generic [ref=e49]: Need a customer account?
+      - link "Create one here" [ref=e50] [cursor=pointer]:
+        - /url: /jc/customer_register_simple.php
+    - generic [ref=e51]: or
+    - generic [ref=e52]:
+      - generic [ref=e53]: Looking for the team workspace?
+      - link "Go to admin and staff access" [ref=e54] [cursor=pointer]:
+        - /url: /jc/index.php

@@ -1,0 +1,174 @@
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - heading " Cavite Auto" [level=2] [ref=e4]:
+        - generic [ref=e5]: 
+        - text: Cavite Auto
+      - paragraph [ref=e6]: Supplies & Services
+    - list [ref=e7]:
+      - listitem [ref=e8]:
+        - link " Dashboard" [ref=e9] [cursor=pointer]:
+          - /url: /jc/customer_dashboard.php
+          - generic [ref=e11]: 
+          - text: Dashboard
+      - listitem [ref=e12]:
+        - link " Find Shops" [ref=e13] [cursor=pointer]:
+          - /url: /jc/customer_shops_search.php
+          - generic [ref=e15]: 
+          - text: Find Shops
+      - listitem [ref=e16]:
+        - link " Shop Products" [ref=e17] [cursor=pointer]:
+          - /url: /jc/customer_shop_products.php
+          - generic [ref=e19]: 
+          - text: Shop Products
+      - listitem [ref=e20]:
+        - link " Book Service" [ref=e21] [cursor=pointer]:
+          - /url: /jc/customer_book_service.php
+          - generic [ref=e23]: 
+          - text: Book Service
+      - listitem [ref=e24]:
+        - link " My Bookings" [ref=e25] [cursor=pointer]:
+          - /url: /jc/customer_bookings.php
+          - generic [ref=e27]: 
+          - text: My Bookings
+      - listitem [ref=e28]:
+        - link " Cart" [ref=e29] [cursor=pointer]:
+          - /url: /jc/customer_checkout.php
+          - generic [ref=e31]: 
+          - text: Cart
+      - listitem [ref=e32]:
+        - link " Logout" [ref=e33] [cursor=pointer]:
+          - /url: /jc/modules/customer_logout.php
+          - generic [ref=e35]: 
+          - text: Logout
+  - generic [ref=e36]:
+    - generic [ref=e37]:
+      - generic [ref=e39]:
+        - generic [ref=e40]: 
+        - textbox "Search system..." [ref=e41]
+      - generic [ref=e42]:
+        - generic [ref=e43]:
+          - generic [ref=e45]: 
+          - generic [ref=e46]:
+            - generic [ref=e47]: Codex Customer
+            - generic [ref=e48]: Customer
+        - button " Logout" [ref=e49] [cursor=pointer]:
+          - generic [ref=e50]: 
+          - text: Logout
+    - generic [ref=e51]:
+      - generic [ref=e53]:
+        - generic [ref=e54]:
+          - heading " Book a Service" [level=1] [ref=e55]:
+            - generic [ref=e56]: 
+            - text: Book a Service
+          - paragraph [ref=e57]: Select a shop and service, choose your preferred date and time
+        - generic [ref=e58]:
+          - generic [ref=e59]:
+            - generic [ref=e60]: 
+            - text: Shop
+          - generic [ref=e61]:
+            - generic [ref=e62]: 
+            - text: Service
+          - generic [ref=e63]:
+            - generic [ref=e64]: 
+            - text: Date & Time
+          - generic [ref=e65]:
+            - generic [ref=e66]: 
+            - text: Confirm
+        - generic [ref=e67]:
+          - generic [ref=e68]:
+            - generic [ref=e69]:
+              - generic [ref=e70]: 
+              - text: Choose a Shop
+            - generic [ref=e72]:
+              - generic [ref=e73]: Auto Shop *
+              - combobox "Auto Shop *" [ref=e74]:
+                - option "Select a shop..."
+                - option "Bacoor Tire & Supply - Bacoor"
+                - option "Cavite Auto Center - Imus" [selected]
+                - option "Dasma Car Care - Dasmarinas"
+          - generic [ref=e75]:
+            - generic [ref=e76]:
+              - generic [ref=e77]: 
+              - text: Choose a Service
+            - generic [ref=e78]:
+              - generic [ref=e79]:
+                - generic [ref=e80]: Service Category *
+                - combobox "Service Category *" [ref=e81]:
+                  - option "Select category..."
+                  - option "Air Conditioning"
+                  - option "Brake Service"
+                  - option "Electrical"
+                  - option "Maintenance" [selected]
+                  - option "Tire Service"
+              - generic [ref=e82]:
+                - generic [ref=e83]: Service *
+                - combobox "Service *" [ref=e84]:
+                  - option "Select a service..."
+                  - option "Change Oil Package - ₱500.00" [selected]
+                  - option "Engine Tune-Up - ₱2200.00"
+                  - option "Preventive Maintenance - ₱1800.00"
+                  - option "Underchassis Check - ₱1500.00"
+          - generic [ref=e120]:
+            - generic [ref=e121]:
+              - generic [ref=e122]: 
+              - text: Service Location
+            - generic [ref=e124]:
+              - generic [ref=e125]: Where do you want the service?
+              - combobox "Where do you want the service?" [ref=e126]:
+                - option "At the Shop" [selected]
+                - option "Home Service"
+            - text: 
+          - generic [ref=e85]:
+            - generic [ref=e86]:
+              - generic [ref=e87]: 
+              - text: Choose Date & Time
+            - generic [ref=e88]:
+              - generic [ref=e89]:
+                - generic [ref=e90]: Date *
+                - textbox "Date *" [active] [ref=e91]: 2026-04-14
+              - generic [ref=e92]:
+                - generic [ref=e93]: Time *
+                - combobox "Time *" [ref=e94]:
+                  - option "Select time..."
+                  - option "08:00 AM"
+                  - option "09:00 AM"
+                  - option "10:00 AM" [selected]
+                  - option "11:00 AM"
+                  - option "01:00 PM"
+                  - option "02:00 PM"
+                  - option "03:00 PM"
+                  - option "04:00 PM"
+                  - option "05:00 PM"
+          - generic [ref=e95]:
+            - generic [ref=e96]:
+              - generic [ref=e97]: 
+              - text: Additional Information (Optional)
+            - generic [ref=e98]:
+              - generic [ref=e99]: Notes or Special Requests
+              - textbox "Notes or Special Requests" [ref=e100]:
+                - /placeholder: Any specific concerns or requests about your service...
+          - generic [ref=e101]:
+            - generic [ref=e102]:
+              - generic [ref=e103]: "Service Price:"
+              - generic [ref=e104]: ₱500.00
+            - generic [ref=e105]:
+              - generic [ref=e106]: "Estimated Duration:"
+              - generic [ref=e107]: 60 minutes
+            - generic [ref=e108]:
+              - generic [ref=e109]: "Estimated Cost:"
+              - generic [ref=e110]: ₱500.00
+          - generic [ref=e111]:
+            - generic [ref=e112]: 
+            - strong [ref=e113]: "Booking Confirmation:"
+            - text: You'll receive a confirmation email and SMS once your booking is confirmed by the shop. Estimated cost is subject to change based on actual service requirements.
+          - generic [ref=e114]:
+            - button " Confirm Booking" [ref=e115] [cursor=pointer]:
+              - generic [ref=e116]:
+                - generic [ref=e117]: 
+                - text: Confirm Booking
+            - link " Cancel" [ref=e118] [cursor=pointer]:
+              - /url: customer_dashboard.php
+              - generic [ref=e119]: 
+              - text: Cancel
+      - status

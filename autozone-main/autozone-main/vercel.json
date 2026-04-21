@@ -1,0 +1,26 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "outputDirectory": ".",
+  "installCommand": "pnpm install --frozen-lockfile",
+  "buildCommand": "pnpm build",
+  "functions": {
+    "api/*.php": {
+      "runtime": "vercel-php@0.9.0"
+    }
+  },
+  "routes": [
+    {
+      "src": "/(.*\\.php)$",
+      "dest": "/api/index"
+    },
+    {
+      "src": "/(.*\\.(?:css|js|mjs|map|png|jpg|jpeg|gif|svg|webp|ico|woff2|woff|ttf|eot|otf|txt|xml|json|pdf|mp4|webm))$",
+      "dest": "/$1"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "/api/index"
+    }
+  ]
+}

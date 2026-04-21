@@ -1,0 +1,290 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - heading " Cavite Auto" [level=2] [ref=e4]:
+        - generic [ref=e5]: 
+        - text: Cavite Auto
+      - paragraph [ref=e6]: Supplies & Services
+    - list [ref=e7]:
+      - listitem [ref=e8]:
+        - link " Dashboard" [ref=e9] [cursor=pointer]:
+          - /url: /jc/dashboard.php
+          - generic [ref=e11]: 
+          - text: Dashboard
+      - listitem [ref=e12]:
+        - link " Inventory" [ref=e13] [cursor=pointer]:
+          - /url: /jc/modules/supplies/supplies.php
+          - generic [ref=e15]: 
+          - text: Inventory
+      - listitem [ref=e16]:
+        - link " Services" [ref=e17] [cursor=pointer]:
+          - /url: /jc/modules/services/services.php
+          - generic [ref=e19]: 
+          - text: Services
+      - listitem [ref=e20]:
+        - link " Shop Map" [ref=e21] [cursor=pointer]:
+          - /url: /jc/modules/shops/shops_map.php
+          - generic [ref=e23]: 
+          - text: Shop Map
+      - listitem [ref=e24]:
+        - link " Suppliers" [ref=e25] [cursor=pointer]:
+          - /url: /jc/modules/suppliers/suppliers.php
+          - generic [ref=e27]: 
+          - text: Suppliers
+      - listitem [ref=e28]:
+        - link " CRM" [ref=e29] [cursor=pointer]:
+          - /url: /jc/admin/crm
+          - generic [ref=e31]: 
+          - text: CRM
+      - listitem [ref=e32]:
+        - link " HR" [ref=e33] [cursor=pointer]:
+          - /url: /jc/admin/hr
+          - generic [ref=e35]: 
+          - text: HR
+      - listitem [ref=e36]:
+        - link " Procurement" [ref=e37] [cursor=pointer]:
+          - /url: /jc/admin/procurement
+          - generic [ref=e39]: 
+          - text: Procurement
+      - listitem [ref=e40]:
+        - link " Accounting" [ref=e41] [cursor=pointer]:
+          - /url: /jc/admin/accounting
+          - generic [ref=e43]: 
+          - text: Accounting
+      - listitem [ref=e44]:
+        - link " Customers" [ref=e45] [cursor=pointer]:
+          - /url: /jc/modules/customers/customers.php
+          - generic [ref=e47]: 
+          - text: Customers
+      - listitem [ref=e48]:
+        - link " Orders" [ref=e49] [cursor=pointer]:
+          - /url: /jc/modules/orders/orders.php
+          - generic [ref=e51]: 
+          - text: Orders
+      - listitem [ref=e52]:
+        - link " Bookings" [ref=e53] [cursor=pointer]:
+          - /url: /jc/admin/bookings
+          - generic [ref=e55]: 
+          - text: Bookings
+      - listitem [ref=e56]:
+        - link " Service History" [ref=e57] [cursor=pointer]:
+          - /url: /jc/modules/service_history/service_history.php
+          - generic [ref=e59]: 
+          - text: Service History
+      - listitem [ref=e60]:
+        - link " Reports" [ref=e61] [cursor=pointer]:
+          - /url: /jc/modules/reports/reports.php
+          - generic [ref=e63]: 
+          - text: Reports
+      - listitem [ref=e64]:
+        - link " Direct Ordering" [ref=e65] [cursor=pointer]:
+          - /url: /jc/modules/dss/dss.php
+          - generic [ref=e67]: 
+          - text: Direct Ordering
+      - listitem [ref=e68]:
+        - link " Access Control" [ref=e69] [cursor=pointer]:
+          - /url: /jc/settings/roles
+          - generic [ref=e71]: 
+          - text: Access Control
+      - listitem [ref=e72]:
+        - link " Logout" [ref=e73] [cursor=pointer]:
+          - /url: /jc/modules/logout.php
+          - generic [ref=e75]: 
+          - text: Logout
+  - generic [ref=e76]:
+    - generic [ref=e77]:
+      - generic [ref=e79]:
+        - generic [ref=e80]: 
+        - textbox "Search system..." [ref=e81]
+      - generic [ref=e82]:
+        - button "" [ref=e83] [cursor=pointer]:
+          - generic [ref=e84]: 
+        - generic [ref=e85]:
+          - generic [ref=e87]: 
+          - generic [ref=e88]:
+            - generic [ref=e89]: Test Admin (CI)
+            - generic [ref=e90]: Admin
+        - button " Logout" [ref=e91] [cursor=pointer]:
+          - generic [ref=e92]: 
+          - text: Logout
+    - generic [ref=e93]:
+      - generic [ref=e94]:
+        - heading "Dashboard" [level=1] [ref=e95]
+        - paragraph [ref=e96]: Welcome back, Test Admin (CI)! Here's what's happening today.
+      - generic [ref=e97]:
+        - generic [ref=e98]:
+          - generic [ref=e99]:
+            - generic [ref=e100]: Pending Orders
+            - generic [ref=e102]: 
+          - generic [ref=e103]: "11"
+          - generic [ref=e104]: Customer orders to process
+        - generic [ref=e105]:
+          - generic [ref=e106]:
+            - generic [ref=e107]: Pending Bookings
+            - generic [ref=e109]: 
+          - generic [ref=e110]: "1"
+          - generic [ref=e111]: Service bookings to review
+        - generic [ref=e112]:
+          - generic [ref=e113]:
+            - generic [ref=e114]: Today's Jobs
+            - generic [ref=e116]: 
+          - generic [ref=e117]: "0"
+          - generic [ref=e118]: Scheduled services today
+        - generic [ref=e119]:
+          - generic [ref=e120]:
+            - generic [ref=e121]: Low Stock Alerts
+            - generic [ref=e123]: 
+          - generic [ref=e124]: "3"
+          - generic [ref=e125]: Items below minimum level
+        - generic [ref=e126]:
+          - generic [ref=e127]:
+            - generic [ref=e128]: Total Revenue
+            - generic [ref=e130]: 
+          - generic [ref=e131]: ₱92,142
+          - generic [ref=e132]: Combined Sales & Services
+        - generic [ref=e133]:
+          - generic [ref=e134]:
+            - generic [ref=e135]: Total Customers
+            - generic [ref=e137]: 
+          - generic [ref=e138]: "4"
+          - generic [ref=e139]: Active registered customers
+      - generic [ref=e140]:
+        - heading " Smart Suggestions (DSS)" [level=2] [ref=e141]:
+          - generic [ref=e142]: 
+          - text: Smart Suggestions (DSS)
+        - list [ref=e143]:
+          - listitem [ref=e144]:
+            - generic [ref=e145]: 
+            - generic [ref=e146]: "Restock \"Tire 185/65 R15\" — only 5 left (min: 12)"
+            - link "View →" [ref=e147] [cursor=pointer]:
+              - /url: /jc/modules/supplies/supplies.php
+          - listitem [ref=e148]:
+            - generic [ref=e149]: 
+            - generic [ref=e150]: "Restock \"Brake Pads (Front)\" — only 5 left (min: 10)"
+            - link "View →" [ref=e151] [cursor=pointer]:
+              - /url: /jc/modules/supplies/supplies.php
+          - listitem [ref=e152]:
+            - generic [ref=e153]: 
+            - generic [ref=e154]: "Restock \"Car Battery 1SM\" — only 4 left (min: 5)"
+            - link "View →" [ref=e155] [cursor=pointer]:
+              - /url: /jc/modules/supplies/supplies.php
+          - listitem [ref=e156]:
+            - generic [ref=e157]: 
+            - generic [ref=e158]: 11 order(s) pending confirmation — review and process them.
+            - link "View →" [ref=e159] [cursor=pointer]:
+              - /url: /jc/modules/orders/orders.php
+          - listitem [ref=e160]:
+            - generic [ref=e161]: 
+            - generic [ref=e162]: 1 booking(s) awaiting approval — schedule them.
+            - link "View →" [ref=e163] [cursor=pointer]:
+              - /url: /jc/modules/service_history/service_history.php
+      - heading " Quick Actions" [level=2] [ref=e164]:
+        - generic [ref=e165]: 
+        - text: Quick Actions
+      - generic [ref=e166]:
+        - link " Manage Orders" [ref=e167] [cursor=pointer]:
+          - /url: modules/orders/orders.php?action=list
+          - generic [ref=e169]: 
+          - generic [ref=e170]: Manage Orders
+        - link " Manage Inventory" [ref=e171] [cursor=pointer]:
+          - /url: modules/supplies/supplies.php
+          - generic [ref=e173]: 
+          - generic [ref=e174]: Manage Inventory
+        - link " Service History" [ref=e175] [cursor=pointer]:
+          - /url: modules/service_history/service_history.php?action=list
+          - generic [ref=e177]: 
+          - generic [ref=e178]: Service History
+        - link " Customer DB" [ref=e179] [cursor=pointer]:
+          - /url: modules/customers/customers.php
+          - generic [ref=e181]: 
+          - generic [ref=e182]: Customer DB
+        - link " DSS Insights" [ref=e183] [cursor=pointer]:
+          - /url: modules/dss/dss.php
+          - generic [ref=e185]: 
+          - generic [ref=e186]: DSS Insights
+      - generic [ref=e187]:
+        - generic [ref=e188]:
+          - heading " Recent Orders" [level=2] [ref=e189]:
+            - generic [ref=e190]: 
+            - text: Recent Orders
+          - table [ref=e191]:
+            - rowgroup [ref=e192]:
+              - 'row "Order # Customer Amount Status" [ref=e193]':
+                - 'columnheader "Order #" [ref=e194]'
+                - columnheader "Customer" [ref=e195]
+                - columnheader "Amount" [ref=e196]
+                - columnheader "Status" [ref=e197]
+            - rowgroup [ref=e198]:
+              - row "ORD-20260413-065443-42F21C Arnel Pineda ₱604.00 Pending" [ref=e199]:
+                - cell "ORD-20260413-065443-42F21C" [ref=e200]
+                - cell "Arnel Pineda" [ref=e201]
+                - cell "₱604.00" [ref=e202]
+                - cell "Pending" [ref=e203]
+              - row "ORD-20260413-065441-CD281B Arnel Pineda ₱704.00 Completed" [ref=e204]:
+                - cell "ORD-20260413-065441-CD281B" [ref=e205]
+                - cell "Arnel Pineda" [ref=e206]
+                - cell "₱704.00" [ref=e207]
+                - cell "Completed" [ref=e208]
+              - row "ORD-20260413-065437-BBF846 Arnel Pineda ₱1,954.00 Cancelled" [ref=e209]:
+                - cell "ORD-20260413-065437-BBF846" [ref=e210]
+                - cell "Arnel Pineda" [ref=e211]
+                - cell "₱1,954.00" [ref=e212]
+                - cell "Cancelled" [ref=e213]
+              - row "ORD-20260413-065118-248682 Arnel Pineda ₱1,108.00 Pending" [ref=e214]:
+                - cell "ORD-20260413-065118-248682" [ref=e215]
+                - cell "Arnel Pineda" [ref=e216]
+                - cell "₱1,108.00" [ref=e217]
+                - cell "Pending" [ref=e218]
+              - row "ORD-20260413-065118-E6AD9F Arnel Pineda ₱704.00 Completed" [ref=e219]:
+                - cell "ORD-20260413-065118-E6AD9F" [ref=e220]
+                - cell "Arnel Pineda" [ref=e221]
+                - cell "₱704.00" [ref=e222]
+                - cell "Completed" [ref=e223]
+          - link "View All Orders →" [ref=e225] [cursor=pointer]:
+            - /url: /jc/modules/orders/orders.php
+        - generic [ref=e226]:
+          - heading " Recent Bookings" [level=2] [ref=e227]:
+            - generic [ref=e228]: 
+            - text: Recent Bookings
+          - table [ref=e229]:
+            - rowgroup [ref=e230]:
+              - row "Date Customer Service Status" [ref=e231]:
+                - columnheader "Date" [ref=e232]
+                - columnheader "Customer" [ref=e233]
+                - columnheader "Service" [ref=e234]
+                - columnheader "Status" [ref=e235]
+            - rowgroup [ref=e236]:
+              - row "2026-04-14 Lea Salonga Brake Cleaning Approved" [ref=e237]:
+                - cell "2026-04-14" [ref=e238]
+                - cell "Lea Salonga" [ref=e239]
+                - cell "Brake Cleaning" [ref=e240]
+                - cell "Approved" [ref=e241]
+              - row "2026-04-12 Arnel Pineda Change Oil Package Pending" [ref=e242]:
+                - cell "2026-04-12" [ref=e243]
+                - cell "Arnel Pineda" [ref=e244]
+                - cell "Change Oil Package" [ref=e245]
+                - cell "Pending" [ref=e246]
+          - link "View All →" [ref=e248] [cursor=pointer]:
+            - /url: /jc/modules/service_history/service_history.php
+      - generic [ref=e249]:
+        - heading " Action Required" [level=2] [ref=e250]:
+          - generic [ref=e251]: 
+          - text: Action Required
+        - list [ref=e252]:
+          - listitem [ref=e253]:
+            - generic [ref=e254]: 
+            - strong [ref=e255]: 3 items
+            - text: are low on stock.
+            - link "Restock Now →" [ref=e256] [cursor=pointer]:
+              - /url: modules/supplies/supplies.php
+          - listitem [ref=e257]:
+            - generic [ref=e258]: 
+            - strong [ref=e259]: 11 new orders
+            - text: are pending approval.
+            - link "Review Orders →" [ref=e260] [cursor=pointer]:
+              - /url: modules/orders/orders.php
+          - listitem [ref=e261]:
+            - strong [ref=e262]: 1 bookings
+            - text: need approval.
+            - link "Review Bookings →" [ref=e263] [cursor=pointer]:
+              - /url: modules/service_history/service_history.php

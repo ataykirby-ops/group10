@@ -1,0 +1,111 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - heading " Cavite Auto" [level=2] [ref=e4]:
+        - generic [ref=e5]: 
+        - text: Cavite Auto
+      - paragraph [ref=e6]: Supplies & Services
+    - list [ref=e7]:
+      - listitem [ref=e8]:
+        - link " Dashboard" [ref=e9] [cursor=pointer]:
+          - /url: /jc/customer_dashboard.php
+          - generic [ref=e11]: 
+          - text: Dashboard
+      - listitem [ref=e12]:
+        - link " Find Shops" [ref=e13] [cursor=pointer]:
+          - /url: /jc/customer_shops_search.php
+          - generic [ref=e15]: 
+          - text: Find Shops
+      - listitem [ref=e16]:
+        - link " Shop Products" [ref=e17] [cursor=pointer]:
+          - /url: /jc/customer_shop_products.php
+          - generic [ref=e19]: 
+          - text: Shop Products
+      - listitem [ref=e20]:
+        - link " Book Service" [ref=e21] [cursor=pointer]:
+          - /url: /jc/customer_book_service.php
+          - generic [ref=e23]: 
+          - text: Book Service
+      - listitem [ref=e24]:
+        - link " My Bookings" [ref=e25] [cursor=pointer]:
+          - /url: /jc/customer_bookings.php
+          - generic [ref=e27]: 
+          - text: My Bookings
+      - listitem [ref=e28]:
+        - link " Cart" [ref=e29] [cursor=pointer]:
+          - /url: /jc/customer_checkout.php
+          - generic [ref=e31]: 
+          - text: Cart
+      - listitem [ref=e32]:
+        - link " Logout" [ref=e33] [cursor=pointer]:
+          - /url: /jc/modules/customer_logout.php
+          - generic [ref=e35]: 
+          - text: Logout
+  - generic [ref=e36]:
+    - generic [ref=e37]:
+      - generic [ref=e39]:
+        - generic [ref=e40]: 
+        - textbox "Search system..." [ref=e41]
+      - generic [ref=e42]:
+        - generic [ref=e43]:
+          - generic [ref=e45]: 
+          - generic [ref=e46]:
+            - generic [ref=e47]: Codex Customer
+            - generic [ref=e48]: Customer
+        - button " Logout" [ref=e49] [cursor=pointer]:
+          - generic [ref=e50]: 
+          - text: Logout
+    - generic [ref=e52]:
+      - generic [ref=e53]:
+        - heading " Find Auto Shops" [level=1] [ref=e54]:
+          - generic [ref=e55]: 
+          - text: Find Auto Shops
+        - paragraph [ref=e56]: Search and filter from trusted auto repair shops in Cavite
+      - generic [ref=e58]:
+        - generic [ref=e59]:
+          - generic [ref=e60]:
+            - generic [ref=e61]: Shop Name
+            - textbox "Shop Name" [ref=e62]:
+              - /placeholder: e.g., Auto Center
+          - generic [ref=e63]:
+            - generic [ref=e64]: Location (Cavite Area)
+            - combobox "Location (Cavite Area)" [ref=e65]:
+              - option "All Areas" [selected]
+              - option "Imus"
+              - option "Dasmarinas"
+              - option "Bacoor"
+              - option "Kawit"
+              - option "Rosario"
+              - option "Cavite City"
+              - option "Trece Martires"
+              - option "Tagaytay"
+          - generic [ref=e66]:
+            - generic [ref=e67]: Minimum Rating
+            - combobox "Minimum Rating" [ref=e68]:
+              - option "All Ratings" [selected]
+              - option "4.5+"
+              - option "4.0+"
+              - option "3.5+"
+              - option "3.0+"
+          - generic [ref=e69]:
+            - generic [ref=e70]: Service Type
+            - combobox "Service Type" [ref=e71]:
+              - option "All Services" [selected]
+              - option "Repair"
+              - option "Maintenance"
+              - option "Diagnostics"
+              - option "Parts Sales"
+              - option "Customization"
+          - generic [ref=e72]:
+            - generic [ref=e73]: Price Range
+            - combobox "Price Range" [ref=e74]:
+              - option "All Prices" [selected]
+              - option "Budget (₱0-₱5,000)"
+              - option "Standard (₱5,000-₱20,000)"
+              - option "Premium (₱20,000+)"
+        - generic [ref=e75]:
+          - button " Search Shops" [ref=e76] [cursor=pointer]:
+            - generic [ref=e77]: 
+            - text: Search Shops
+          - link "Reset Filters" [ref=e78] [cursor=pointer]:
+            - /url: customer_shops_search.php
